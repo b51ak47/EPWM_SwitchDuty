@@ -1,0 +1,12 @@
+# KEIL build output
+KEIL/Objects/
+KEIL/Listings/
+KEIL/*.uvguix.*
+
+# VSCode build output
+VSCode/out/
+VSCode/tmp/
+
+# General
+*.o
+*.d

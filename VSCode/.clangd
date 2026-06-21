@@ -1,0 +1,14 @@
+CompileFlags:
+  CompilationDatabase: >-
+    c:\Users\user\Desktop\ML_M55M1_SampleCode\M55M1BSP-3.01.003\SampleCode\StdDriver\EPWM_SwitchDuty\VSCode\out\EPWM_SwitchDuty\ARMCLANG\Release
+  Add:
+    - >-
+      -IC:/Users/user/Desktop/ML_M55M1_SampleCode/M55M1BSP-3.01.003/SampleCode/StdDriver/EPWM_SwitchDuty/VSCode/../../../../Library/CMSIS/Core/Include
+    - >-
+      -IC:/Users/user/Desktop/ML_M55M1_SampleCode/M55M1BSP-3.01.003/SampleCode/StdDriver/EPWM_SwitchDuty/VSCode/../../../../Library/Device/Nuvoton/M55M1/Include
+    - >-
+      -IC:/Users/user/Desktop/ML_M55M1_SampleCode/M55M1BSP-3.01.003/SampleCode/StdDriver/EPWM_SwitchDuty/VSCode/../../../../Library/StdDriver/inc
+    - >-
+      -IC:/Users/user/Desktop/ML_M55M1_SampleCode/M55M1BSP-3.01.003/SampleCode/StdDriver/EPWM_SwitchDuty/VSCode/tmp/EPWM_SwitchDuty.Release+ARMCLANG
+    - >-
+      -IC:/Users/user/AppData/Local/arm/packs/Nuvoton/NuMicroM55_DFP/3.1.4-rc.3/Library/Device/Nuvoton/M55M1/Include

@@ -1,0 +1,84 @@
+build:
+  generated-by: csolution version 2.9.0
+  solution: EPWM_SwitchDuty.csolution.yml
+  project: EPWM_SwitchDuty.cproject.yml
+  context: EPWM_SwitchDuty.Release+ARMCLANG
+  compiler: AC6
+  device: Nuvoton::M55M1H2LJAE
+  device-pack: Nuvoton::NuMicroM55_DFP@3.1.4-rc.3
+  processor:
+    dsp: on
+    endian: little
+    fpu: dp
+    mve: fp
+    trustzone: off
+    core: Cortex-M55
+  packs:
+    - pack: Nuvoton::NuMicroM55_DFP@3.1.4-rc.3
+      path: ${CMSIS_PACK_ROOT}/Nuvoton/NuMicroM55_DFP/3.1.4-rc.3
+  optimize: balanced
+  debug: on
+  misc:
+    ASM:
+      - -masm=auto
+    C:
+      - -std=c11
+      - -fno-rtti -funsigned-char -fshort-enums -fshort-wchar -ffunction-sections -fdata-sections -Wall
+      - -D__MICROLIB
+    CPP:
+      - -xc++
+      - -std=c++11
+      - -fno-rtti -funsigned-char -fshort-enums -fshort-wchar -ffunction-sections -fdata-sections -Wall
+      - -D__MICROLIB
+    Link:
+      - --library_type=microlib --map --load_addr_map_info --xref --callgraph --symbols
+      - --info sizes --info totals --info unused --info veneers
+      - --strict --summary_stderr --info summarysizes
+  define:
+    - STDIN_ECHO: 1
+  add-path:
+    - ../../../../Library/CMSIS/Core/Include
+    - ../../../../Library/Device/Nuvoton/M55M1/Include
+    - ../../../../Library/StdDriver/inc
+    - ${CMSIS_PACK_ROOT}/Nuvoton/NuMicroM55_DFP/3.1.4-rc.3/Library/Device/Nuvoton/M55M1/Include
+  add-path-asm:
+    - ${CMSIS_PACK_ROOT}/Nuvoton/NuMicroM55_DFP/3.1.4-rc.3/Library/Device/Nuvoton/M55M1/Include
+  output-dirs:
+    intdir: tmp
+    outdir: out/EPWM_SwitchDuty/ARMCLANG/Release
+    rtedir: RTE
+  output:
+    - type: bin
+      file: EPWM_SwitchDuty.bin
+    - type: elf
+      file: EPWM_SwitchDuty.axf
+  linker:
+    script: ../../../../Library/Device/Nuvoton/M55M1/Source/ARM/M55M1.scf
+  groups:
+    - group: CMSIS
+      files:
+        - file: ../../../../Library/Device/Nuvoton/M55M1/Source/startup_M55M1.c
+          category: sourceC
+        - file: ../../../../Library/Device/Nuvoton/M55M1/Source/system_M55M1.c
+          category: sourceC
+    - group: Library
+      files:
+        - file: ../../../../Library/StdDriver/src/retarget.c
+          category: sourceC
+        - file: ../../../../Library/StdDriver/src/clk.c
+          category: sourceC
+        - file: ../../../../Library/StdDriver/src/sys.c
+          category: sourceC
+        - file: ../../../../Library/StdDriver/src/uart.c
+          category: sourceC
+        - file: ../../../../Library/StdDriver/src/epwm.c
+          category: sourceC
+    - group: User
+      files:
+        - file: ../main.c
+          category: sourceC
+  licenses:
+    - license: <proprietary> Apache 2.0 License
+      license-agreement: ${CMSIS_PACK_ROOT}/Nuvoton/NuMicroM55_DFP/3.1.4-rc.3/LICENSE
+      packs:
+        - pack: Nuvoton::NuMicroM55_DFP@3.1.4-rc.3

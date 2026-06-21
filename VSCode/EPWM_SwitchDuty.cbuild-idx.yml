@@ -1,0 +1,16 @@
+build-idx:
+  generated-by: csolution version 2.14.0
+  csolution: EPWM_SwitchDuty.csolution.yml
+  cbuild-run: out/EPWM_SwitchDuty+ARMCLANG.cbuild-run.yml
+  tmpdir: tmp
+  cprojects:
+    - cproject: EPWM_SwitchDuty.cproject.yml
+  cbuilds:
+    - cbuild: out/EPWM_SwitchDuty/ARMCLANG/Release/EPWM_SwitchDuty.Release+ARMCLANG.cbuild.yml
+      project: EPWM_SwitchDuty
+      configuration: .Release+ARMCLANG
+      messages:
+        info:
+          - EPWM_SwitchDuty.cbuild-pack.yml - file is already up-to-date
+          - EPWM_SwitchDuty+ARMCLANG.cbuild-run.yml - file is already up-to-date
+          - EPWM_SwitchDuty.Release+ARMCLANG.cbuild.yml - file is already up-to-date

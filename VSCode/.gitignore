@@ -1,0 +1,7 @@
+# Build output
+out/
+tmp/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
